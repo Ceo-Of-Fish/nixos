@@ -1,0 +1,68 @@
+{ pkgs, config, ... }:
+{
+  programs.fish = {
+    enable = true;
+    interactiveShellInit = ''
+      set fish_greeting # Disable greeting
+
+      function nu_pipe
+        # We use -c to execute the 'input' command specifically
+        eval $argv | nu -c "input"
+      end
+    '';
+    shellAbbrs = {
+#     example = "example full command"
+      cd = "z";
+      ll = "ls -l";
+      appimage = "nix-shell -p appimage-run";
+      update = "nix-shell -p npins --quiet --run 'doas npins -d /etc/nixos/npins/ update'";
+      upgrade = "doas nixos-rebuild switch";      
+    };
+  };
+  documentation.man.generateCaches = false; # I rarly use man,
+  environment.systemPackages = with pkgs; [
+    fishPlugins.done
+    fishPlugins.fzf-fish
+    fishPlugins.bass
+    fishPlugins.forgit
+    fishPlugins.hydro
+    fzf
+    fishPlugins.grc
+    grc
+    nushell
+  ];
+
+  # The cooler cd
+  programs.zoxide = { 
+    enable = true;
+    enableFishIntegration = true;
+  };
+
+
+  # Starship 
+  programs.starship = {
+    enable = true;
+    
+    # This automatically generates the starship.toml file for you
+    settings = {
+      add_newline = true;
+      
+      # Example customization: changing the prompt symbol
+      character = {
+        success_symbol = "[➜](bold green)";
+        error_symbol = "[➜](bold red)";
+      };
+
+      # Example: Customize the directory display
+      directory = {
+        truncation_length = 3;
+        truncate_to_repo = true;
+      };
+    };
+  };
+
+  # 4. (Optional) Add a Nerd Font so Starship icons render correctly
+  fonts.packages = with pkgs; [
+    nerd-fonts.fira-code  # Or whichever font you prefer
+  ];
+}
