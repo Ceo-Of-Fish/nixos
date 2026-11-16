@@ -1,0 +1,14 @@
+{ pkgs, config, ... }:
+{
+  environment.systemPackages = with pkgs; [
+    bitwarden-cli
+    yt-dlp
+    android-tools
+    btop
+    git
+    tree
+    wine
+    npins
+  ];
+  services.mullvad-vpn.enable = true; # for the gui app, check gui section.
+}

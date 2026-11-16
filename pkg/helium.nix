@@ -1,0 +1,49 @@
+{ config, pkgs, ... }:
+let
+  sources = import ../npins;
+in
+{
+  imports = [
+    (sources.helium-browser + "/modules/nixos")
+  ];
+
+  programs.helium = {
+    enable = true;
+
+    # Optional: override the package
+    # package = pkgs.helium;
+
+    flags = [
+#      "--disable-gpu"
+      "--ozone-platform-hint=auto"
+    ];
+
+    # Written to /etc/chromium/policies/managed/helium-nixos.json & /etc/helium/policies/managed/ 
+    policies = {
+      "ShowHomeButton" = true;
+      "HomePageLocation" = ["https://hister.tysona.cv"];
+      "HomepageIsNewTabPage" = false;
+      "RestoreOnStartup" = 4;
+      "RestoreOnStartupURLs" = "https://hister.tysona.cv";
+
+      "DefaultSearchProviderEnabled" = true;
+      "DefaultSearchProviderName" = "Searxng";
+      "DefaultSearchProviderKeyword" = "Searxng";
+      "DefaultSearchProviderSearchURL" = "http://127.0.0.1:8888/?q={searchTerms}";
+      # Sign-in, sync, saved passwords, and form autofill
+      "BrowserSignin" = 0;
+      "SyncDisabled" = true;
+      "PasswordManagerEnabled" = false;
+      "AutofillAddressEnabled" = false;
+      "AutofillCreditCardEnabled" = false;
+
+      # Suggestions and site permissions
+      "SearchSuggestEnabled" = false;
+      "DefaultNotificationsSetting" = 2;
+      "DefaultGeolocationSetting" = 2;
+
+      # Disable Chromium usage metrics reporting
+      "MetricsReportingEnabled" = false;
+    };
+  };
+}
