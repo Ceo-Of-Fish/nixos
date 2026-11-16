@@ -4,6 +4,8 @@
     bitwarden-cli
     yt-dlp
     android-tools
+    gnupg
+    pinentry-tty
     btop
     git
     tree
