@@ -72,10 +72,7 @@ in
           url_query = "url";
           title_query = "title";
           content_query = "metadata/description";
-          thumbnail_query = false;
-          headers = {
-            Authorization = "Bearer supersecreatepaswword";
-          };
+          thumbnail_query = true;
         }
 #        {
 #          name = "example";
