@@ -21,7 +21,7 @@ in
 /* ----------------------------HARDWARE-------------------------- */
 
       ./hardware-configuration.nix  # Duh we need hardware
-
+      "${sources.sops-nix}/modules/sops" # sops.nix
 /* ----------------------------PKGS------------------------------ */
 
       ./pkg/art.nix             # Art programs.
@@ -68,6 +68,14 @@ in
   ];
   nix.settings.nix-path = config.nix.nixPath;
   nix.channel.enable = false;
+
+/* ----------------------------SOPS NIX-------------------------- */
+
+  sops = {
+    defaultSopsFile = ./secrets.yaml;
+    age.keyFile = "/home/banana/.config/sops/age/keys.txt";
+  };
+
 
 /* ----------------------------ANYTHING ELSE--------------------- */
 
