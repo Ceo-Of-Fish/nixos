@@ -14,8 +14,9 @@ in
     # package = pkgs.helium;
 
     flags = [
-#      "--disable-gpu"
       "--ozone-platform-hint=auto"
+      "--force-dark-mode"
+      "--enable-features=WebContentsForceDark"
     ];
 
     # Written to /etc/chromium/policies/managed/helium-nixos.json & /etc/helium/policies/managed/ 
