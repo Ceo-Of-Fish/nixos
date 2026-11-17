@@ -46,7 +46,7 @@
       };
     };
     options = {
-      globalAnnounceEnabled = false;
+      globalAnnounceEnabled = true;
       listenAddresses = [
         "default"
         "relay://169.58.254.128:22067/?id=RI2XIA2-6ZIEEH3-7G2KPSP-O4RXA7T-IPBF7KN-HY3XFFM-BWGDGW7-WUZPCAN&networkTimeout=2m0s&pingInterval=1m0s&providedBy=my+VPS"
