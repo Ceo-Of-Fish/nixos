@@ -10,14 +10,17 @@
         eval $argv | nu -c "input"
       end
     '';
-    shellAbbrs = {
-#     example = "example full command"
-      cd = "z";
-      ll = "ls -l";
-      appimage = "nix-shell -p appimage-run";
+    shellAbbrs = { # will replace the shortcut into full commands
+      gc = "git commit -a";
+      ga = "git add -A ./";
+      gp = "git push";
+    };
+    shellAliases = { # will act like a alise and not replace it
       update = "nix-shell -p npins --quiet --run 'doas npins -d /etc/nixos/npins/ update'";
       upgrade-all = "nix-shell -p npins --quiet --run 'doas npins -d /etc/nixos/npins/ update && doas nixos-rebuild switch'";
       upgrade = "doas nixos-rebuild switch";
+      cd = "z";
+      ll = "ls -la";
     };
   };
   documentation.man.cache.enable = false; # saves some time on each rebuild
@@ -34,20 +37,20 @@
   ];
 
   # The cooler cd
-  programs.zoxide = { 
+  programs.zoxide = {
     enable = true;
     enableFishIntegration = true;
   };
 
 
-  # Starship 
+  # Starship
   programs.starship = {
     enable = true;
-    
+
     # This automatically generates the starship.toml file for you
     settings = {
       add_newline = true;
-      
+
       # Example customization: changing the prompt symbol
       character = {
         success_symbol = "[➜](bold green)";

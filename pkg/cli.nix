@@ -4,6 +4,7 @@
     bitwarden-cli
     yt-dlp
     android-tools
+    gh # github cli
     gnupg
     pinentry-tty
     btop
