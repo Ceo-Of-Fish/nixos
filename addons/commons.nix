@@ -71,9 +71,16 @@
 */
     stateVersion = "26.11"; # reqired and will send a warning when changed.
   };
+  zramSwap = {
+    enable = true;
+    algorithm = "zstd";
+    memoryPercent = 25;
+    priority = 100; # The linux kernel will try to use this when possible
+  };
   swapDevices = [{
     device = "/var/lib/swapfile";
-    size = 4*1024; # 4GB swap file 
+    size = 512; # 512MB swap file, used just in case ram becomes full
+    priority = 10; # means the kernel won't use unless nessary
   }];
   nixpkgs.config.allowUnfree = true;
   services.printing.enable = true;
