@@ -17,6 +17,7 @@
     pkgs.libreoffice
     pkgs.vscodium
     pkgs.winetricks
+    pkgs.snapshot
     pkgs.lutris
     pkgs.tutanota-desktop
     pkgs.stremio-linux-shell

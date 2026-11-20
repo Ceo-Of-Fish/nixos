@@ -9,9 +9,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "12b31f019e1554071596cc3acb131b966a9c34f2",
-      "url": "https://github.com/nix-community/flake-firefox-nightly/archive/12b31f019e1554071596cc3acb131b966a9c34f2.tar.gz",
-      "hash": "sha256-PBSwa1T9Fqf/MYqEtSR2B2m4EC8bzDoVSBuYpejrUP8="
+      "revision": "f0c578fc77d6957b781af92498d6411b4c86d86c",
+      "url": "https://github.com/nix-community/flake-firefox-nightly/archive/f0c578fc77d6957b781af92498d6411b4c86d86c.tar.gz",
+      "hash": "sha256-/jcex9VQf/GDbrq3FyJSGmFb8q1VhaNCbUq2xx/fdBI="
     },
     "helium-browser": {
       "type": "Git",
@@ -22,9 +22,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "1230f02322b369aae7c0c560ccfc4235ca76546a",
-      "url": "https://github.com/oxcl/nix-flake-helium-browser/archive/1230f02322b369aae7c0c560ccfc4235ca76546a.tar.gz",
-      "hash": "sha256-jO7WGLnwlfyQOvnEki8Rlb2vt74XaPkB47kpcObZd7I="
+      "revision": "6b7088a2caec0218ceddee38097800afb9f37b04",
+      "url": "https://github.com/oxcl/nix-flake-helium-browser/archive/6b7088a2caec0218ceddee38097800afb9f37b04.tar.gz",
+      "hash": "sha256-XlujG//pSVsAnqOtL5OsogghW2pASLXmmB169fuKc8o="
     },
     "home-manager": {
       "type": "Git",
@@ -35,16 +35,16 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "82ce401aa350502897c3f2e85f384d61cd3b0b6d",
-      "url": "https://github.com/nix-community/home-manager/archive/82ce401aa350502897c3f2e85f384d61cd3b0b6d.tar.gz",
-      "hash": "sha256-rkrJwLgLSHBnXfgoSKIDa+2LLGdTqynsV3GAxOTGhUU="
+      "revision": "2b13c9cb3aa20653e6f8ee0b7f8331a53ea9b0a9",
+      "url": "https://github.com/nix-community/home-manager/archive/2b13c9cb3aa20653e6f8ee0b7f8331a53ea9b0a9.tar.gz",
+      "hash": "sha256-+CPrP74GDJ63f7bgEFC9Av4hbxc7K9WUNv1ZVRifRe8="
     },
     "nixpkgs": {
       "type": "Channel",
       "name": "nixpkgs-unstable",
       "artifact": "nixexprs.tar.xz",
-      "url": "https://releases.nixos.org/nixpkgs/nixpkgs-26.11pre1118975.2074cc672349/nixexprs.tar.xz",
-      "hash": "sha256-QG/HY0t5t3sfT2ozW/Ikis5Klqf0X4nfTuLvFaBpNno="
+      "url": "https://releases.nixos.org/nixpkgs/nixpkgs-26.11pre1122334.e21fec321d73/nixexprs.tar.xz",
+      "hash": "sha256-i4bQ1+DYOg+08KQNJDtmhTlFnn1DYUMKGzVOfBt23mQ="
     },
     "nur-expressions": {
       "type": "Git",
@@ -55,9 +55,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "33f773785fc1f6bec35344bdc7c630cbd41b92b9",
-      "url": "https://gitlab.com/api/v4/projects/rycee%2Fnur-expressions/repository/archive.tar.gz?sha=33f773785fc1f6bec35344bdc7c630cbd41b92b9",
-      "hash": "sha256-ZPws7f4lzdUEEZ9OjwtYjSCZqsg22Pkb31rA81Jg2rA="
+      "revision": "928b5b572e3703f1ccaf833ca0a544c6440c598e",
+      "url": "https://gitlab.com/api/v4/projects/rycee%2Fnur-expressions/repository/archive.tar.gz?sha=928b5b572e3703f1ccaf833ca0a544c6440c598e",
+      "hash": "sha256-s6upKTApq3l2JzGsW+bhBqtAvyU8PU9zMHDTIe3UxZU="
     },
     "sops-nix": {
       "type": "Git",
@@ -68,9 +68,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "11e5885d241743ff0193465d533b20e754bc3ce0",
-      "url": "https://github.com/Mic92/sops-nix/archive/11e5885d241743ff0193465d533b20e754bc3ce0.tar.gz",
-      "hash": "sha256-3q/hxp/flW1PnV3Dx+H3p8kHGEHJ7251BqVMNsAAB9E="
+      "revision": "7c637afdccdf9bcf35c4a2d67b58a77c1fd843a4",
+      "url": "https://github.com/Mic92/sops-nix/archive/7c637afdccdf9bcf35c4a2d67b58a77c1fd843a4.tar.gz",
+      "hash": "sha256-Y28AMB8lyKjASdJ0BVsR2AqR1cUsVuo8RVVpzHoECho="
     }
   },
   "version": 8
