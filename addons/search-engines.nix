@@ -67,7 +67,7 @@ in
           shortcut = "mls";
           categories = [ "general" ];
           paging = false; 
-          search_url = "https://hister.tysona.cv/search?q={query}&format=json";
+          search_url = "https://hister.tyson.land/search?q={query}&format=json";
           results_query = "documents";
           url_query = "url";
           title_query = "title";

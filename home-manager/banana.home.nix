@@ -11,7 +11,7 @@
   
     profiles.banana = {
       settings = {
-        "browser.startup.homepage" = "https://hister.tysona.cv/";
+        "browser.startup.homepage" = "https://hister.tyson.land/";
         
        # Removes unwanted ads and bloat
         "browser.newtabpage.activity-stream.widgets.enabled" = false;
@@ -215,7 +215,7 @@
               bookmarks = [
                 {
                   name = "Password manager"; 
-                  url = "https://vaultwarden.tysona.cv";
+                  url = "https://vaultwarden.tyson.land";
                 }
                 {
                   name = "SyncThing";
@@ -223,11 +223,11 @@
                 }
                 {
                   name = "blog"; 
-                  url = "https://blog.tysona.cv";
+                  url = "https://blog.tyson.land";
                 }
                 {
                   name = "Nextcloud";
-                  url = "https://nextcloud.tysona.cv";
+                  url = "https://nextcloud.tyson.land";
                 }
               ];
             }
@@ -270,7 +270,7 @@
             name = "SearX";
             urls = [
               {
-                template = "https://searxng.tysona.cv/search?q={searchTerms}";
+                template = "https://searxng.tyson.land/search?q={searchTerms}";
               }
             ];
             iconMapObj."16" =
@@ -282,7 +282,7 @@
             name = "Hister";
             urls = [
               {
-                template = "http://hister.tysona.cv/?q={searchTerms}"; 
+                template = "http://hister.tyson.land/?q={searchTerms}"; 
               }
             ];
             iconMapObj."16" =
@@ -334,7 +334,7 @@
   programs.git = {
     settings.banana = {
       name  = "aiden";
-      email = "aiden@tysona.cv";
+      email = "aiden@mail.tysona.land";
     };
   };
 
