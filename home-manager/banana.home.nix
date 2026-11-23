@@ -20,7 +20,7 @@
         "browser.newtabpage.activity-stream.showSponsoredStories" = false;
         "browser.newtabpage.activity-stream.feeds.section.topstories" = false;
         "browser.newtabpage.activity-stream.feeds.section.topstories.options" = false;
-#        "browser.nova.enabled" = false; # They Fokin Disable this from happing
+        "browser.nova.enabled" = false; # They Fokin Disable this from happing
     
         # Increases security
         "browser.contentblocking.category" = "strict";

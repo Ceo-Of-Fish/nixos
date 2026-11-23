@@ -3,6 +3,7 @@
   environment.systemPackages = with pkgs; [
      pkgs.prismlauncher 
      pkgs.lutris
+     daggerfall-unity # daggerfall unity verison
   ];
   programs.steam = {
     enable = true;

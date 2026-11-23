@@ -9,9 +9,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "f0c578fc77d6957b781af92498d6411b4c86d86c",
-      "url": "https://github.com/nix-community/flake-firefox-nightly/archive/f0c578fc77d6957b781af92498d6411b4c86d86c.tar.gz",
-      "hash": "sha256-/jcex9VQf/GDbrq3FyJSGmFb8q1VhaNCbUq2xx/fdBI="
+      "revision": "33e4c6aaf4d696b738ad85d0f3781475e63f5641",
+      "url": "https://github.com/nix-community/flake-firefox-nightly/archive/33e4c6aaf4d696b738ad85d0f3781475e63f5641.tar.gz",
+      "hash": "sha256-KNxotl2+10g0T06kkgf0u6CgqFRR80Nwg8n9bvHkEt0="
     },
     "helium-browser": {
       "type": "Git",
@@ -35,16 +35,16 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "2b13c9cb3aa20653e6f8ee0b7f8331a53ea9b0a9",
-      "url": "https://github.com/nix-community/home-manager/archive/2b13c9cb3aa20653e6f8ee0b7f8331a53ea9b0a9.tar.gz",
-      "hash": "sha256-+CPrP74GDJ63f7bgEFC9Av4hbxc7K9WUNv1ZVRifRe8="
+      "revision": "6857c7f7c338ad181729c52071386b0d3afa24bc",
+      "url": "https://github.com/nix-community/home-manager/archive/6857c7f7c338ad181729c52071386b0d3afa24bc.tar.gz",
+      "hash": "sha256-1RJm4DEu7YHJv94sjSY7sjqT+kHx/AUwmtUN4dtFBUo="
     },
     "nixpkgs": {
       "type": "Channel",
       "name": "nixpkgs-unstable",
       "artifact": "nixexprs.tar.xz",
-      "url": "https://releases.nixos.org/nixpkgs/nixpkgs-26.11pre1122334.e21fec321d73/nixexprs.tar.xz",
-      "hash": "sha256-i4bQ1+DYOg+08KQNJDtmhTlFnn1DYUMKGzVOfBt23mQ="
+      "url": "https://releases.nixos.org/nixpkgs/nixpkgs-26.11pre1125912.93a9ed0a8660/nixexprs.tar.xz",
+      "hash": "sha256-tFvjrdir1xJuUxdmsv+yK9PiZ4IMnFCeT8z0iayTlso="
     },
     "nur-expressions": {
       "type": "Git",
@@ -55,9 +55,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "928b5b572e3703f1ccaf833ca0a544c6440c598e",
-      "url": "https://gitlab.com/api/v4/projects/rycee%2Fnur-expressions/repository/archive.tar.gz?sha=928b5b572e3703f1ccaf833ca0a544c6440c598e",
-      "hash": "sha256-s6upKTApq3l2JzGsW+bhBqtAvyU8PU9zMHDTIe3UxZU="
+      "revision": "e80d6b27d377d16f1c4517788c807a6b2b643f76",
+      "url": "https://gitlab.com/api/v4/projects/rycee%2Fnur-expressions/repository/archive.tar.gz?sha=e80d6b27d377d16f1c4517788c807a6b2b643f76",
+      "hash": "sha256-eEYtDG99UbXeBMbQDTTAuLsagBoNL5pLsVuRNqnncRE="
     },
     "sops-nix": {
       "type": "Git",
