@@ -8,10 +8,9 @@
     pkgs.godot_4
     pkgs.mullvad-browser
     pkgs.ladybird
-    pkgs.ratty
     pkgs.vesktop
     pkgs.thunderbird
-    pkgs.video-downloader
+    pkgs.video-downloader # reqires the yt-dlp in pkg/cli
     pkgs.obsidian
     pkgs.localsend
     pkgs.libreoffice

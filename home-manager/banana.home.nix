@@ -10,7 +10,10 @@
     languagePacks = [ "en-US" ];
   
     profiles.banana = {
+      userChrome = "/etc/nixos/home-manager/FirefoxNovaFix/userChrome.css";
+      userContent = "/etc/nixos/home-manager/FirefoxNovaFix/userContent.css";
       settings = {
+        "devtools.chrome.enabled" = true; # allows for the css above
         "browser.startup.homepage" = "https://hister.tyson.land/";
         
        # Removes unwanted ads and bloat

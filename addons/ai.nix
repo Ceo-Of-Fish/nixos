@@ -3,6 +3,7 @@
 
   environment.systemPackages = [
     pkgs.nodejs # if I start using this for other htings I may move this
+    pkgs.qwen-code
   ];
 
   services.ollama = {
