@@ -21,6 +21,7 @@
       upgrade = "doas nixos-rebuild switch";
       cd = "z";
       ll = "ls -la";
+      build-iso = "nix-build '<nixpkgs/nixos>' -A config.system.build.isoImage -I nixos-config=/etc/nixos/iso.nix";
     };
   };
   documentation.man.cache.enable = false; # saves some time on each rebuild
