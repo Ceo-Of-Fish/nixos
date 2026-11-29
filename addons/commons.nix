@@ -1,6 +1,9 @@
 # These are the common items that every config uses so its easier to have it here, yes it is a mess, no I don't care
 { config, pkgs, ... }:
 {
+
+  boot.supportedFilesystems = [ "bcachefs" ];
+
   nix.settings.experimental-features = [ "nix-command" "flakes" ];
  
   services.flatpak.enable = true;

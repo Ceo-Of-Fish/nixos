@@ -119,7 +119,7 @@ else
   (( disk_bytes > 5 * 1024 * 1024 * 1024 )) ||
     die "BIOS layout needs a disk larger than 5 GiB."
 
-  parted -s "$target_disk" \
+  parted -s "$target_disk" -- \
     mkpart BIOS_GRUB 1MiB 3MiB \
     set 1 bios_grub on \
     name 1 BIOS_GRUB \
