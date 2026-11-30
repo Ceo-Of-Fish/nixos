@@ -4,7 +4,7 @@
 let
   # Use the same Python interpreter as the SearXNG package.
   python = pkgs.python3;
-  aiOverview = python.pkgs.callPackage ./searxng-addon.nix { };
+  aiOverview = python.pkgs.callPackage ../addons/searxng-addon.nix { };
 
   searxngWithAiOverview = pkgs.searxng.overridePythonAttrs (old: {
     propagatedBuildInputs =

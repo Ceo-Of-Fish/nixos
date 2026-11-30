@@ -24,7 +24,7 @@ ask_yes_no() {
 
 [[ $EUID -eq 0 ]] || die "Root must be used. Run this script as root."
 
-for cmd in lsblk parted partprobe udevadm cryptsetup bcachefs mount umount \
+for cmd in lsblk parted partprobe udevadm cryptsetup btrfs mkfs.btrfs mount umount \
            git nixos-generate-config mkfs.fat mkswap swapon; do
   command -v "$cmd" >/dev/null 2>&1 || die "Required command not found: $cmd"
 done
@@ -196,10 +196,28 @@ done
 
 [[ -b "/dev/mapper/$MAPPER_NAME" ]] || die "Encrypted mapper device did not appear."
 
-# Format and mount the encrypted root filesystem.
-bcachefs format "/dev/mapper/$MAPPER_NAME"
-mkdir -p "$MOUNT_ROOT"
-mount -t bcachefs "/dev/mapper/$MAPPER_NAME" "$MOUNT_ROOT"
+# Format the encrypted device as Btrfs and create subvolumes.
+# DESTRUCTIVE: this erases any filesystem currently inside the mapper.
+mkfs.btrfs -f -L NIXOS_ROOT "/dev/mapper/$MAPPER_NAME"
+
+mkdir -p "$MOUNT_ROOT/.btrfs-top"
+mount -t btrfs -o subvolid=5 "/dev/mapper/$MAPPER_NAME" "$MOUNT_ROOT/.btrfs-top"
+
+btrfs subvolume create "$MOUNT_ROOT/.btrfs-top/@root"
+btrfs subvolume create "$MOUNT_ROOT/.btrfs-top/@home"
+btrfs subvolume create "$MOUNT_ROOT/.btrfs-top/@etc"
+btrfs subvolume create "$MOUNT_ROOT/.btrfs-top/@nix"
+
+umount "$MOUNT_ROOT/.btrfs-top"
+rmdir "$MOUNT_ROOT/.btrfs-top"
+
+# Mount the root subvolume and its separate subvolumes.
+mount -t btrfs -o subvol=@root "/dev/mapper/$MAPPER_NAME" "$MOUNT_ROOT"
+
+mkdir -p "$MOUNT_ROOT/home" "$MOUNT_ROOT/etc" "$MOUNT_ROOT/nix"
+mount -t btrfs -o subvol=@home "/dev/mapper/$MAPPER_NAME" "$MOUNT_ROOT/home"
+mount -t btrfs -o subvol=@etc  "/dev/mapper/$MAPPER_NAME" "$MOUNT_ROOT/etc"
+mount -t btrfs -o subvol=@nix  "/dev/mapper/$MAPPER_NAME" "$MOUNT_ROOT/nix"
 
 if [[ "$firmware" == "UEFI" ]]; then
   mkdir -p "$MOUNT_ROOT/boot/efi"
@@ -212,8 +230,8 @@ cd "$MOUNT_ROOT/etc"
 [[ ! -e "$MOUNT_ROOT/etc/nixos" ]] || die "$MOUNT_ROOT/etc/nixos already exists; refusing to overwrite it."
 git clone "$REPO_URL" nixos
 cd "$MOUNT_ROOT/etc/nixos"
-[[ -f example.configuration.nix ]] || die "Repository is missing example.configuration.nix."
-cp example.configuration.nix configuration.nix
+[[ -f .example.configuration.nix ]] || die "Repository is missing example.configuration.nix."
+cp .example.configuration.nix configuration.nix
 
 nixos-generate-config --root "$MOUNT_ROOT"
 
