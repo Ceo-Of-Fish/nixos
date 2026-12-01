@@ -10,6 +10,9 @@
         eval $argv | nu -c "input"
       end
     '';
+    shellInit = ''
+      set -gx SSH_AUTH_SOCK /home/banana/.bitwarden-ssh-agent.sock
+    '';
     shellAbbrs = { # will replace the shortcut into full commands
       gc = "git commit -a";
       ga = "git add -A ./";
