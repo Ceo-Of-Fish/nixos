@@ -62,6 +62,11 @@ in
           weight = 0.4;
         }
         {
+          name = "brave"; 
+          disabled = true; # brave is having some supid "http://go." links
+          weight = 0.4;
+        }
+        {
           name = "Hister";
           engine = "json_engine";
           shortcut = "mls";
