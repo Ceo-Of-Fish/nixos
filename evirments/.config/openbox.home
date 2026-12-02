@@ -1,0 +1,22 @@
+{ pkgs, config, ... }:
+{
+
+  home.packages = with pkgs; [
+    jgmenu # app menu
+    tint2 # the bar
+  ];
+  programs.feh = {
+    enable = true;
+ # Todo: do this    programs.feh.themes = { }
+  };
+  services.dunst = { 
+    enable = true;
+#    configFile = /etc/nixos/home-manager/assets/TODO: make the dam config file here
+#    settings = {} #todo this too
+/*   iconTheme = {
+        package = (insert the name of the package used here);
+        name = "hicolor";
+        package = <derivation hicolor-icon-theme-0.18>;
+        size = "32x32";
+      }; */ # yata, todo
+}
