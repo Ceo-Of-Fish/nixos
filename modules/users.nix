@@ -2,7 +2,6 @@
 {
   sops.secrets = {
     banana_password_hash.neededForUsers = true;
-    root_password_hash.neededForUsers = true;
   };
 
   users.users.banana = {
@@ -21,9 +20,10 @@
     mode = "0400";
   };
 */
+  # root options 
   users.users.root.extraGroups = [ "nixos-edit" ];
-  users.users.root.hashedPasswordFile = config.sops.secrets.root_password_hash.path;
-#  ssh keys
+  users.users.root.hashedPassword = "!"; # disable root password login
+
   users.users.banana.openssh.authorizedKeys.keys = [
     "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOQv77sdYeIbtfALLxbiumReGxlJLB21oCRD5lnrThLj banana" # my main non-root user
     "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOQv77sdYeIbtfALLxbiumReGxlJLB21oCRD5lnrThLj root" # root
@@ -32,7 +32,7 @@
   /* allow users under the nixos-edit group to edit items inside of /etc/nixos while still being owned by root */
   users.groups.nixos-edit = {};
   environment.systemPackages = [ pkgs.acl ];
-
+  # edits the permissing in /etc/nixos, you should run "doas chown --recursive root:nixos-edit /etc/nixos" if root owns too much
   systemd.tmpfiles.settings."10-nixos-edit"."/etc/nixos".d = {
     user = "root";
     group = "nixos-edit";
