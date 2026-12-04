@@ -58,6 +58,7 @@ if (( now - saved > SEVEN_DAYS )); then
             ;;
     esac
 else
+echo " "
 echo "Pins are up to date."
 fi
 
