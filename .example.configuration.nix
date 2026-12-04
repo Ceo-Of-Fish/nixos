@@ -27,12 +27,13 @@ in
 
 /* ----------------------------------Packages------------------------------ */
 
-      ./packages/art.nix    # Art programs.
-      ./packages/cli.nix    # Mostly CLI programs.
-      ./packages/extars.nix # Anything that doesn't fit in normal ones.
-      ./packages/gaming.nix # steam, lutris, etc
-      ./packages/gui.nix    # gui apps like stremio.
-      ./packages/helium.nix # helium pkg
+      ./packages/art.nix     # Art programs.
+      ./packages/cli.nix     # Mostly CLI programs.
+      ./packages/extars.nix  # Anything that doesn't fit in normal ones.
+      ./packages/gaming.nix  # steam, lutris, etc
+      ./packages/gui.nix     # gui apps like stremio.
+      ./packages/helium.nix  # helium pkg
+      ./packages/scripts.nix # Contains and packages scripts
 
 /* ----------------------------------Modules------------------------------- */
 
