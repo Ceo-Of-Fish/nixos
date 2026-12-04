@@ -19,9 +19,9 @@
       gp = "git push";
     };
     shellAliases = { # will act like a alise and not replace it
-      update = "nix-shell -p npins --quiet --run 'doas npins -d /etc/nixos/npins/ update'";
-      upgrade-all = "nix-shell -p npins --quiet --run 'doas npins -d /etc/nixos/npins/ update && doas nixos-rebuild switch'";
-      upgrade = "doas nixos-rebuild switch";
+#      update = "nix-shell -p npins --quiet --run 'doas npins -d /etc/nixos/npins/ update'";
+#      upgrade-all = "nix-shell -p npins --quiet --run 'doas npins -d /etc/nixos/npins/ update && doas nixos-rebuild switch'";
+#      upgrade = "doas nixos-rebuild switch";
       cd = "z";
       ll = "ls -la";
       build-iso = "nix-build '<nixpkgs/nixos>' -A config.system.build.isoImage -I nixos-config=/etc/nixos/iso.nix";

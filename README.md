@@ -17,6 +17,5 @@ Welcome! if you're reading this it means that you are either me(if so, why?), or
 - ./packages: Packages
 - ./modules: Services that can be enabled inside of ./configuration.nix
 - ./evirments: DE's and WM's with the configs for them inside of ./evirments/.config/
-- ./nixos-iso tools for building an ISO that can streamline the process of installing.
- 
+- ./nixos-iso tools for building an ISO that can streamline the process of installing. 
 ## Feel free to check out my other git repos or websites!
