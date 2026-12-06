@@ -1,5 +1,21 @@
 {
   "pins": {
+    "degoog": {
+      "type": "GitRelease",
+      "repository": {
+        "type": "GitHub",
+        "owner": "degoog-org",
+        "repo": "degoog"
+      },
+      "pre_releases": false,
+      "version_upper_bound": null,
+      "release_prefix": null,
+      "submodules": false,
+      "version": "1.2.0",
+      "revision": "1f7d2f172aad3ed5e5a69aa227b384573203742c",
+      "url": "https://api.github.com/repos/degoog-org/degoog/tarball/refs/tags/1.2.0",
+      "hash": "sha256-bO0JoA5/gw43Y6B1CwZaFo8IJlwyn9yVgTktlDnjpF8="
+    },
     "firefox-nightly": {
       "type": "Git",
       "repository": {

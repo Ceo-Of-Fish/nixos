@@ -10,6 +10,7 @@
     btop
     git
     tree
+    nom
     wine
     npins
   ];
