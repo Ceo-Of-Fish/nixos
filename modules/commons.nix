@@ -4,8 +4,8 @@
 
   boot.supportedFilesystems = [ "bcachefs" ];
 
-  nix.settings.experimental-features = [ "nix-command" "flakes" ];
- 
+#  nix.settings.experimental-features = [ "nix-command" "flakes" ];
+  nix.channel.enable = false; 
   services.flatpak.enable = true;
   networking.networkmanager.enable = true;
   hardware.bluetooth = {

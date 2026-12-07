@@ -43,6 +43,7 @@ in
       ./modules/commons.nix        # All the shared items
       ./modules/ai.nix             #
       ./modules/searxng.nix        #
+#      ./modules/degoog.nix
       ./modules/users.nix          #
 
                 ## ./addons should never be added ##
@@ -73,7 +74,6 @@ in
     "nixos-config=/etc/nixos/configuration.nix"
   ];
   nix.settings.nix-path = config.nix.nixPath;
-  nix.channel.enable = false;
 
 /* ----------------------------------SopsNix------------------------------- */
 
