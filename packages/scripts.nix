@@ -11,5 +11,10 @@
 #      runtimeInputs = [ ];
       text = builtins.readFile ./scripts/upgrade.sh;
     })
+    (writeShellApplication {
+      name = "askfish";
+#      runtimeInputs = [ ];
+      text = builtins.readFile ./scripts/askfish.sh;
+    })
   ];
 }
