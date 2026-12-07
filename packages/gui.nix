@@ -8,7 +8,6 @@
     pkgs.godot_4
     pkgs.mullvad-browser
     pkgs.ladybird
-    pkgs.vesktop
     pkgs.thunderbird
     pkgs.video-downloader # reqires the yt-dlp in pkg/cli
     pkgs.obsidian
@@ -21,6 +20,10 @@
     pkgs.tutanota-desktop
     pkgs.stremio-linux-shell
     pkgs.bitwarden-desktop 
+    (pkgs.discord.override {
+      withOpenASAR = true;
+      withVencord = true; # complementary
+    })
   ];
   services.mullvad-vpn.gui.enable = true;
 }
