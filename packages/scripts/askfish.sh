@@ -1,14 +1,15 @@
 #!/usr/bin/env fish
+set -e
+model="llama3.2:3b"
+log="$HOME/ollama.log"
 
-set -l model "llama3.2:3b"
-set -l log "$HOME/ollama.log"
+if [ "$#" -eq 0 ]; then
+  echo "Usage: askfish \"your prompt\"" >&2
+  exit 2
+fi
 
-if test (count $argv) -eq 0
-    echo "Usage: "(status filename)" \"your prompt\"" >&2
-    exit 2
-end
 
-set -l prompt (string join " " -- $argv)
-
-# Print the answer and append it to the log.
-ollama run "$model" "$prompt" | tee -a "$log"
+prompt="$*"
+# shellcheck disable=SC2016
+fish -c 'ollama run "$argv[1]" "$argv[2]" | tee -a "$argv[3]"' \
+  -- "$model" "$prompt" "$log"
