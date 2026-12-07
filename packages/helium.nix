@@ -22,11 +22,10 @@ in
     # Written to /etc/chromium/policies/managed/helium-nixos.json & /etc/helium/policies/managed/ 
     policies = {
       "ShowHomeButton" = true;
-      "HomePageLocation" = ["https://hister.tyson.land"];
+      "HomepageLocation" = "https://hister.tyson.land";
       "HomepageIsNewTabPage" = false;
       "RestoreOnStartup" = 4;
-      "RestoreOnStartupURLs" = "https://hister.tyson.land";
-
+      "NewTabPageLocation" = "https://hister.tyson.land";
       "DefaultSearchProviderEnabled" = true;
       "DefaultSearchProviderName" = "Searxng";
       "DefaultSearchProviderKeyword" = "Searxng";
