@@ -69,6 +69,7 @@ in
         {
           name = "Hister";
           engine = "json_engine";
+          weight = 0.4;
           shortcut = "mls";
           categories = [ "general" ];
           paging = false; 
