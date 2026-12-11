@@ -1,8 +1,13 @@
 { pkgs, config, ... }:
+let
+  sources = import ../npins;
+  hytale = pkgs.callPackage (sources.hytale-launcher-nix + "/package.nix") { };
+in
 {
   environment.systemPackages = with pkgs; [
-     pkgs.prismlauncher 
-     pkgs.lutris
+     prismlauncher 
+     lutris
+     hytale.hytale-launcher# hytale
      daggerfall-unity # daggerfall unity verison
   ];
   programs.steam = {

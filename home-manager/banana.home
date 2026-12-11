@@ -10,10 +10,16 @@
     languagePacks = [ "en-US" ];
   
     profiles.banana = {
-      userChrome = "/etc/nixos/home-manager/FirefoxNovaFix/userChrome.css";
-      userContent = "/etc/nixos/home-manager/FirefoxNovaFix/userContent.css";
+      userChrome = ''
+        @import "firefox-proton-anti-nova-theme/chrome/userChrome.css";
+      '';
+
+      userContent = ''
+        @import "firefox-proton-anti-nova-theme/chrome/userContent.css";
+      '';
       settings = {
         "devtools.chrome.enabled" = true; # allows for the css above
+        "svg.context-properties.content.enabled" = true;
         "browser.startup.homepage" = "https://hister.tyson.land/";
         
        # Removes unwanted ads and bloat
@@ -373,6 +379,7 @@
   # Home Manager is pretty good at managing dotfiles. The primary way to manage
   # plain files is through 'home.file'.
   home.file = {
+    ".config/mozilla/firefox/banana/chrome/firefox-proton-anti-nova-theme".source = ./firefox-proton-anti-nova-theme/chrome;
     # # Building this configuration will create a copy of 'dotfiles/screenrc' in
     # # the Nix store. Activating the configuration will then make '~/.screenrc' a
     # # symlink to the Nix store copy.

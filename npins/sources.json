@@ -25,9 +25,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "abf008c1e6e0a38c8db28f7c90e0efd05cd9e897",
-      "url": "https://github.com/nix-community/flake-firefox-nightly/archive/abf008c1e6e0a38c8db28f7c90e0efd05cd9e897.tar.gz",
-      "hash": "sha256-xylLqkBKKhU7kRM0+EcAhk/ZaDCxH0viPatUqhoiQYY="
+      "revision": "b1ea5403ca564fc80c35ab8a37c37e74c15987a7",
+      "url": "https://github.com/nix-community/flake-firefox-nightly/archive/b1ea5403ca564fc80c35ab8a37c37e74c15987a7.tar.gz",
+      "hash": "sha256-BpBUKS531fk9IshkIypkj5bWvGHt7bBjfBZOaJ3hhIo="
     },
     "helium-browser": {
       "type": "Git",
@@ -38,9 +38,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "a3871e081775bc997ced21f51235f55d2ef8d710",
-      "url": "https://github.com/oxcl/nix-flake-helium-browser/archive/a3871e081775bc997ced21f51235f55d2ef8d710.tar.gz",
-      "hash": "sha256-G+6tzjrnetAh5pmuQhcl/43fukVOTbxctDE1cpju1kY="
+      "revision": "8d7d83c3a3f3ba0b810a211f33664d6e49f4d412",
+      "url": "https://github.com/oxcl/nix-flake-helium-browser/archive/8d7d83c3a3f3ba0b810a211f33664d6e49f4d412.tar.gz",
+      "hash": "sha256-2NkKnliVpp60sgF4/u5adZOU20A3Jfz0x4WuoxfxR7w="
     },
     "home-manager": {
       "type": "Git",
@@ -51,16 +51,29 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "d1cf0f656eb69a0d2806b8ca8c58eeaabb71de7c",
-      "url": "https://github.com/nix-community/home-manager/archive/d1cf0f656eb69a0d2806b8ca8c58eeaabb71de7c.tar.gz",
-      "hash": "sha256-glxniXYcE4w6t5i0SSfl2iRT1iNcT6n4J52KEZayFDA="
+      "revision": "24e60be4c1e46ad242ef55631be1eabcb5f4065e",
+      "url": "https://github.com/nix-community/home-manager/archive/24e60be4c1e46ad242ef55631be1eabcb5f4065e.tar.gz",
+      "hash": "sha256-QaGnMLLsQ5OAAZmbvCPVN3gzJbgQKctlXnc/ObujPvY="
+    },
+    "hytale-launcher-nix": {
+      "type": "Git",
+      "repository": {
+        "type": "GitHub",
+        "owner": "JPyke3",
+        "repo": "hytale-launcher-nix"
+      },
+      "branch": "main",
+      "submodules": false,
+      "revision": "cd4dc140229bc662998ef262516ea0321b60dee2",
+      "url": "https://github.com/JPyke3/hytale-launcher-nix/archive/cd4dc140229bc662998ef262516ea0321b60dee2.tar.gz",
+      "hash": "sha256-/sKAYDqcl2aZNMighA5NyrNIohHAqWZ/ihkHdG9zF2U="
     },
     "nixpkgs": {
       "type": "Channel",
       "name": "nixpkgs-unstable",
       "artifact": "nixexprs.tar.xz",
-      "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1133810.478c8314389e/nixexprs.tar.xz",
-      "hash": "sha256-Nk+eBvdls+yiU9jMbA5oNgWcqnMhd3heBx+e1hha4UI="
+      "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1138872.9215894a320d/nixexprs.tar.xz",
+      "hash": "sha256-/x8d4PRON8Hla+QqnVZEWD9ltn1/F8QF506et/fsdSc="
     },
     "nur-expressions": {
       "type": "Git",
@@ -71,9 +84,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "856c59ed46297a3d1c189092e1e906845a94fda1",
-      "url": "https://gitlab.com/api/v4/projects/rycee%2Fnur-expressions/repository/archive.tar.gz?sha=856c59ed46297a3d1c189092e1e906845a94fda1",
-      "hash": "sha256-SwQP5PBg4LnaF5bW7lpaNaEC4DZVMYPYczzeNvMfoCo="
+      "revision": "f028aeaeaf6772febd56bd94579021c5f05aff85",
+      "url": "https://gitlab.com/api/v4/projects/rycee%2Fnur-expressions/repository/archive.tar.gz?sha=f028aeaeaf6772febd56bd94579021c5f05aff85",
+      "hash": "sha256-w1g/M0gUSm2nHX/qw7r1YpD3B1zLLyMPtPOgoaQ4b24="
     },
     "sops-nix": {
       "type": "Git",
@@ -84,9 +97,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "d797e27c9d03344ffafabb8552549441517b04df",
-      "url": "https://github.com/Mic92/sops-nix/archive/d797e27c9d03344ffafabb8552549441517b04df.tar.gz",
-      "hash": "sha256-iTiR9jR4eQz71CPCpaVSbSRzKqRfwcEDDriQ+GNHLio="
+      "revision": "c60841d57ffe90c58b845298e873b63cca15afdd",
+      "url": "https://github.com/Mic92/sops-nix/archive/c60841d57ffe90c58b845298e873b63cca15afdd.tar.gz",
+      "hash": "sha256-FvrkC+tXHYwaAMUzBfKDwbQIvxBHfwhRmUEOt8Tr8gc="
     }
   },
   "version": 8
