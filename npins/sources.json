@@ -1,20 +1,17 @@
 {
   "pins": {
-    "degoog": {
-      "type": "GitRelease",
+    "bun2nix": {
+      "type": "Git",
       "repository": {
         "type": "GitHub",
-        "owner": "degoog-org",
-        "repo": "degoog"
+        "owner": "nix-community",
+        "repo": "bun2nix"
       },
-      "pre_releases": false,
-      "version_upper_bound": null,
-      "release_prefix": null,
+      "branch": "master",
       "submodules": false,
-      "version": "1.2.0",
-      "revision": "1f7d2f172aad3ed5e5a69aa227b384573203742c",
-      "url": "https://api.github.com/repos/degoog-org/degoog/tarball/refs/tags/1.2.0",
-      "hash": "sha256-bO0JoA5/gw43Y6B1CwZaFo8IJlwyn9yVgTktlDnjpF8="
+      "revision": "0f2a1f0b6f42cebe3b149bf62d38754c5e0e9729",
+      "url": "https://github.com/nix-community/bun2nix/archive/0f2a1f0b6f42cebe3b149bf62d38754c5e0e9729.tar.gz",
+      "hash": "sha256-9BMxlTxCCDAeoNLtb1a/st7udtTIJep+wpUzquA29VU="
     },
     "firefox-nightly": {
       "type": "Git",
@@ -28,6 +25,19 @@
       "revision": "b1ea5403ca564fc80c35ab8a37c37e74c15987a7",
       "url": "https://github.com/nix-community/flake-firefox-nightly/archive/b1ea5403ca564fc80c35ab8a37c37e74c15987a7.tar.gz",
       "hash": "sha256-BpBUKS531fk9IshkIypkj5bWvGHt7bBjfBZOaJ3hhIo="
+    },
+    "flake-parts_2": {
+      "type": "Git",
+      "repository": {
+        "type": "GitHub",
+        "owner": "hercules-ci",
+        "repo": "flake-parts"
+      },
+      "branch": "main",
+      "submodules": false,
+      "revision": "63bf28d1422cb81de4e64a29cb4c7b92ca5d97fc",
+      "url": "https://github.com/hercules-ci/flake-parts/archive/63bf28d1422cb81de4e64a29cb4c7b92ca5d97fc.tar.gz",
+      "hash": "sha256-Ljl9I/IJyDOIfWQtXod8f81JnDgc4HoveQrobekrtX4="
     },
     "helium-browser": {
       "type": "Git",
