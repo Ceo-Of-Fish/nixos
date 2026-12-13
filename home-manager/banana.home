@@ -11,11 +11,11 @@
   
     profiles.banana = {
       userChrome = ''
-        @import "firefox-proton-anti-nova-theme/chrome/userChrome.css";
+        @import ".firefox-proton-anti-nova-theme/chrome/userChrome.css";
       '';
 
       userContent = ''
-        @import "firefox-proton-anti-nova-theme/chrome/userContent.css";
+        @import ".firefox-proton-anti-nova-theme/chrome/userContent.css";
       '';
       settings = {
         "devtools.chrome.enabled" = true; # allows for the css above
