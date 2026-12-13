@@ -8,14 +8,22 @@
     enable = true;
   
     languagePacks = [ "en-US" ];
-  
+    policies.ExtensionSettings."proton-theme@mozilla.org".installation_mode = "force_installed";  
     profiles.banana = {
       userChrome = ''
-        @import ".firefox-proton-anti-nova-theme/chrome/userChrome.css";
-      '';
+        .titlebar-spacer {
+          display: none !important;
+        }
 
-      userContent = ''
-        @import ".firefox-proton-anti-nova-theme/chrome/userContent.css";
+        :root {
+          --border-radius-medium: 8px !important;
+          --border-radius-xlarge: 8px !important;
+        }
+
+        .tab-background {
+          margin-top: 4px !important;
+          margin-bottom: 4px !important;
+        }
       '';
       settings = {
         "devtools.chrome.enabled" = true; # allows for the css above
@@ -342,8 +350,8 @@
 
   programs.git = {
     settings.banana = {
-      name  = "aiden";
-      email = "aiden@mail.tysona.land";
+      name  = "burger";
+      email = "mawo@mail.tysona.land";
     };
   };
 
@@ -379,7 +387,7 @@
   # Home Manager is pretty good at managing dotfiles. The primary way to manage
   # plain files is through 'home.file'.
   home.file = {
-    ".config/mozilla/firefox/banana/chrome/firefox-proton-anti-nova-theme".source = ./firefox-proton-anti-nova-theme/chrome;
+#    ".config/mozilla/firefox/banana/chrome/firefox-proton-anti-nova-theme".source = ./firefox-proton-anti-nova-theme/chrome;
     # # Building this configuration will create a copy of 'dotfiles/screenrc' in
     # # the Nix store. Activating the configuration will then make '~/.screenrc' a
     # # symlink to the Nix store copy.
