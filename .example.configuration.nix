@@ -16,10 +16,11 @@ in
   imports =
     [ 
 
-/* ----------------------------------Hardware------------------------------ */
+/* ----------------------------------Reqired------------------------------- */
 
       ./hardware-configuration.nix  # Duh we need hardware
       "${sources.sops-nix}/modules/sops" # sops.nix
+      ./modules/commons.nix # contains all the common infomation
 
 /* ----------------------------------HomeManager--------------------------- */
 
@@ -38,12 +39,10 @@ in
 /* ----------------------------------Modules------------------------------- */
 
                  ## Note There Are A Lot Of These ##
-      ./modules/syncthing.nix         # syncthing
+      ./modules/syncthing.nix      # syncthing
       ./modules/access-control.nix # Doas
-      ./modules/commons.nix        # All the shared items
       ./modules/ai.nix             #
       ./modules/searxng.nix        #
-#      ./modules/degoog.nix
       ./modules/users.nix          #
 
                 ## ./addons should never be added ##
@@ -52,7 +51,7 @@ in
 
       ./evirments/cinnamon.nix
       ./evirments/twin.nix # https://github.com/cosmos72/twin
-
+#     ./evirments/openbox.nix # not ready
 /* ----------------------------------Shells-------------------------------- */
 
   ## The default shell is set in the ./modules/users.nix file! ##
