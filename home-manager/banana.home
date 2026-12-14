@@ -273,7 +273,7 @@
       search = {
         engines = {
           searxng = {
-            name = "SearXNG";
+            name = "Searxng";
             urls = [
               {
                 template = "http://127.0.0.1:8888/search?q={searchTerms}";
@@ -281,10 +281,10 @@
             ];
             iconMapObj."16" =
               "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/searxng.svg";
-            definedAliases = [ "@searx" ];
+            definedAliases = [ "@searxng" ];
           };
-          searx = {
-            name = "SearX";
+          searxng-online = {
+            name = "Searxng-online";
             urls = [
               {
                 template = "https://searxng.tyson.land/search?q={searchTerms}";
@@ -292,7 +292,7 @@
             ];
             iconMapObj."16" =
               "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/searxng.svg";
-            definedAliases = [ "@searx1" ];
+            definedAliases = [ "@searxng-online" ];
           };
 
           hister = {
@@ -308,8 +308,8 @@
           };
         };
       
-        default = "searx";
-        order = [ "searx" "searx1" "hister" "ddg" ];
+        default = "searxng";
+        order = [ "searxng" "searxng-online" "hister" "ddg" ];
       };
       
       extensions.packages =

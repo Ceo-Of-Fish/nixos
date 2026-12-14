@@ -14,6 +14,7 @@
     pkgs.localsend
     pkgs.libreoffice
     pkgs.vscodium
+    pkgs.vscode-extensions.jnoortheen.nix-ide
     pkgs.winetricks
     pkgs.snapshot
     pkgs.lutris
