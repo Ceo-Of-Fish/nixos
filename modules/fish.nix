@@ -17,6 +17,9 @@
       gc = "git commit -a";
       ga = "git add -A ./";
       gp = "git push";
+      daos = "doas";
+      dsoa = "doas";
+      dsao = "doas";
     };
     shellAliases = { # will act like a alise and not replace it
 #      update = "nix-shell -p npins --quiet --run 'doas npins -d /etc/nixos/npins/ update'";
@@ -25,6 +28,9 @@
       cd = "z";
       ll = "ls -la";
       build-iso = "nix-build '<nixpkgs/nixos>' -A config.system.build.isoImage -I nixos-config=/etc/nixos/iso.nix";
+      vi = "echo 'nah fam, opeing in nano' && sleep 2 && nano";
+      vim = "echo 'nah fam, opeing in nano' && sleep 2 && nano";
+      nvim = "echo 'nah fam, opeing in nano' && sleep 2 && nano";
     };
   };
   documentation.man.cache.enable = false; # saves some time on each rebuild
