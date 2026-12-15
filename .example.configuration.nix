@@ -1,7 +1,9 @@
+
 { config, pkgs, inputs, ... }:
 let
   sources = import ./npins;
 in
+
 {
   boot.kernelPackages = pkgs.linuxPackages_latest;  # lastest stable
 # boot.kernelPackages = pkgs.linuxPackages_testing; # mainline
