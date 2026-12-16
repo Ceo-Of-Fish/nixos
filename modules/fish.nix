@@ -27,7 +27,7 @@
 #      upgrade = "doas nixos-rebuild switch";
       cd = "z";
       ll = "ls -la";
-      build-iso = "nix-build '<nixpkgs/nixos>' -A config.system.build.isoImage -I nixos-config=/etc/nixos/iso.nix";
+      build-iso = "nix-build '<nixpkgs/nixos>' -A config.system.build.isoImage -I nixos-config=/etc/nixos/nixos-iso/iso.nix";
       vi = "echo 'nah fam, opeing in nano' && sleep 2 && nano";
       vim = "echo 'nah fam, opeing in nano' && sleep 2 && nano";
       nvim = "echo 'nah fam, opeing in nano' && sleep 2 && nano";
