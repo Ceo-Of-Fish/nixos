@@ -31,6 +31,7 @@
       vi = "echo 'nah fam, opeing in nano' && sleep 2 && nano";
       vim = "echo 'nah fam, opeing in nano' && sleep 2 && nano";
       nvim = "echo 'nah fam, opeing in nano' && sleep 2 && nano";
+      upgrade = "nh os switch -f '<nixpkgs/nixos>'";
     };
   };
   documentation.man.cache.enable = false; # saves some time on each rebuild
