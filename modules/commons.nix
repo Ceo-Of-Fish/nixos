@@ -4,7 +4,15 @@
 
   boot.supportedFilesystems = [ "bcachefs" ];
 
-#  nix.settings.experimental-features = [ "nix-command" "flakes" ];
+  nix.settings.experimental-features = [ "nix-command" ];
+
+  programs.nh = {
+    enable = true;
+#    clean.enable = true;
+#    clean.extraArgs = "--keep-since 4d --keep 3";
+#    flake = "/home/user/my-nixos-config"; # sets NH_OS_FLAKE variable for you
+  };
+
   nix.channel.enable = false; 
   services.flatpak.enable = true;
   networking.networkmanager.enable = true;
