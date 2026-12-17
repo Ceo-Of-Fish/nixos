@@ -97,6 +97,19 @@
       "revision": "c60841d57ffe90c58b845298e873b63cca15afdd",
       "url": "https://github.com/Mic92/sops-nix/archive/c60841d57ffe90c58b845298e873b63cca15afdd.tar.gz",
       "hash": "sha256-FvrkC+tXHYwaAMUzBfKDwbQIvxBHfwhRmUEOt8Tr8gc="
+    },
+    "twin": {
+      "type": "Git",
+      "repository": {
+        "type": "GitHub",
+        "owner": "cosmos72",
+        "repo": "twin"
+      },
+      "branch": "main",
+      "submodules": false,
+      "revision": "4df3bf53f39593825c18f1d7402063cfefe57068",
+      "url": "https://github.com/cosmos72/twin/archive/4df3bf53f39593825c18f1d7402063cfefe57068.tar.gz",
+      "hash": "sha256-P7s++zfGzNDkKWCCjt3cqmV/W6K3bCHJFYvNQOqgdb4="
     }
   },
   "version": 8
