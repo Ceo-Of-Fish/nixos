@@ -1,9 +1,14 @@
-{ pkgs, config, ... }:
+{ pkgs, config, lib, packages, ... }:
 {
-  environment.systemPackages = with pkgs; [
-    kdePackages.kdenlive
-    krita
-    gimp
-    inkscape
-  ];
+  options.packages.art.enable =
+    lib.mkEnableOption "Art Programs";
+
+  config = lib.mkIf config.packages.art.enable {
+    environment.systemPackages = with pkgs; [
+      kdePackages.kdenlive
+      krita
+      gimp
+      inkscape
+    ];
+  };
 }
