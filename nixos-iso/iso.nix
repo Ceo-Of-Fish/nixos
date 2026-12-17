@@ -32,5 +32,6 @@
     bitwarden-cli
     bitwarden-desktop
   ];
+  nixpkgs.config.allowUnfree = true;
   networking.enableB43Firmware = true; # allows for networking on the X140e
 }

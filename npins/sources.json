@@ -52,6 +52,19 @@
       "url": "https://github.com/JPyke3/hytale-launcher-nix/archive/cd4dc140229bc662998ef262516ea0321b60dee2.tar.gz",
       "hash": "sha256-/sKAYDqcl2aZNMighA5NyrNIohHAqWZ/ihkHdG9zF2U="
     },
+    "nix-flatpak": {
+      "type": "Git",
+      "repository": {
+        "type": "GitHub",
+        "owner": "gmodena",
+        "repo": "nix-flatpak"
+      },
+      "branch": "main",
+      "submodules": false,
+      "revision": "02656785ab214fa1c9655f1beaaf0269eeeec2ca",
+      "url": "https://github.com/gmodena/nix-flatpak/archive/02656785ab214fa1c9655f1beaaf0269eeeec2ca.tar.gz",
+      "hash": "sha256-f7Z4PmfnRxf7+37NN48ep+KsQauGtL5REE99pJtMNp8="
+    },
     "nixpkgs": {
       "type": "Channel",
       "name": "nixpkgs-unstable",
