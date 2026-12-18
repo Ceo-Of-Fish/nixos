@@ -1,15 +1,19 @@
-{ pkgs, config, ... }:
+{ pkgs, lib, config, ... }:
 let
-  sources = import ../npins;
+  sources = builtins.import ../npins;
 in
 {
   imports = [
-    "${sources.nix-flatpak}/modules/nixos.nix"
+    (sources.nix-flatpak + "/modules/nixos.nix")
   ];
-  services.flatpak = {
-    enable = true;
-    packages = [
-      "org.vinegarhq.Sober"
-    ];
+  options.modules.flatpak.enable = lib.mkEnableOption "flatpaks";
+
+  config = lib.mkIf config.modules.flatpak.enable {
+    services.flatpak = {
+     enable = true;
+     packages = [
+        "org.vinegarhq.Sober"
+      ];
+    };
   };
 }

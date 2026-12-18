@@ -342,6 +342,7 @@
         [
           ublock-origin
           bitwarden
+          stylus
         ];
 
     };
