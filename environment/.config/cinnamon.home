@@ -26,8 +26,8 @@
     };
 
     "org/cinnamon/desktop/background" = {
-      picture-uri = "file:///etc/nixos/home-manager/assets/wallpapers";
-      picture-options = "slideshow";
+      picture-uri = "file:///etc/nixos/home-manager/assets/wallpapers/od_cinnamon.png";
+      picture-options = "wallpaper";
       color-shading-type = "solid";
       primary-color = "#000000";
       secondary-color = "#000000";
