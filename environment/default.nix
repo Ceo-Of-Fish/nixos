@@ -1,10 +1,10 @@
-{ lib, ... }:
+{ lib, config, ... }:
 
 {
   imports = [
     ./cinnamon.nix
     ./twin.nix
   ];
-  options.environment.enable =
-    lib.mkEnableOption "yus";
+  services.xserver.enable = true;
+  services.xserver.displayManager.lightdm.enable = true;
 }
