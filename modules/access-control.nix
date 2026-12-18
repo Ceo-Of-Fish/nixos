@@ -4,12 +4,11 @@
     lib.mkEnableOption "access control";
 
   config = lib.mkIf config.modules.access-control.enable {
-    environment.systemPackages = with pkgs; [
-      services.openssh = {
+    services.openssh = {
       enable = true;
       openFirewall = true;
       settings = {
-        PasswordAuthentication = false;
+       PasswordAuthentication = false;
         KbdInteractiveAuthentication = true;
         PermitRootLogin = "yes"; 
         AllowUsers = [ "banana" "root"];
@@ -17,7 +16,6 @@
         PerSourcePenalties = "crash:3600s authfail:3600s max:86400s";
       };
     };
-  # doas
 
     security = {
       sudo.enable = false; # removes gross sudo

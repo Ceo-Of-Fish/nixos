@@ -1,4 +1,4 @@
-{ pkgs, config, ... }:
+{ pkgs, config, lib, ... }:
 {
   options.modules.ai.enable =
     lib.mkEnableOption "Ai stuff";
