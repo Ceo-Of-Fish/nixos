@@ -8,6 +8,19 @@
 
     nix.settings.experimental-features = [ "nix-command" ];
 
+    #fonts
+    fonts.packages = with pkgs; [
+      noto-fonts
+      noto-fonts-cjk-sans
+      noto-fonts-color-emoji
+      liberation_ttf
+      fira-code
+      fira-code-symbols
+      mplus-outline-fonts.githubRelease
+      dina-font
+      proggyfonts
+    ];
+
     programs.nh = {
       enable = true;
   #    clean.enable = true;
