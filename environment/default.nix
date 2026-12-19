@@ -5,6 +5,7 @@
     ./cinnamon.nix
     ./twin.nix
     ./hyprland.nix
+    ./dwm.nix
   ];
   services.xserver.enable = true;
   services.xserver.displayManager.lightdm.enable = true;
