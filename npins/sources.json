@@ -9,9 +9,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "62e4e36606307c2e5e921848f54f65cc4e379af3",
-      "url": "https://github.com/nix-community/flake-firefox-nightly/archive/62e4e36606307c2e5e921848f54f65cc4e379af3.tar.gz",
-      "hash": "sha256-/JS8R0KtZf5yqiwIMS1W7g9Ngj8FkxV3R5/nCWxEwt0="
+      "revision": "0437b2b891850986fb1b94b645972e65937d30c1",
+      "url": "https://github.com/nix-community/flake-firefox-nightly/archive/0437b2b891850986fb1b94b645972e65937d30c1.tar.gz",
+      "hash": "sha256-T+6q8Y7duYZjkQVD0UL4TLTJhFH5LHAbiRe49yKRi18="
     },
     "helium-browser": {
       "type": "Git",
@@ -22,9 +22,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "8d7d83c3a3f3ba0b810a211f33664d6e49f4d412",
-      "url": "https://github.com/oxcl/nix-flake-helium-browser/archive/8d7d83c3a3f3ba0b810a211f33664d6e49f4d412.tar.gz",
-      "hash": "sha256-2NkKnliVpp60sgF4/u5adZOU20A3Jfz0x4WuoxfxR7w="
+      "revision": "9db24f88937943a467cf628b225264df0947555b",
+      "url": "https://github.com/oxcl/nix-flake-helium-browser/archive/9db24f88937943a467cf628b225264df0947555b.tar.gz",
+      "hash": "sha256-gfy0WLkhKqyWZ35ar75zTik7xpjmbXxo1ZGZ1Xa2Rjk="
     },
     "home-manager": {
       "type": "Git",
@@ -35,9 +35,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "e101d9a9c6366e12006d2e540d8491b6396fe568",
-      "url": "https://github.com/nix-community/home-manager/archive/e101d9a9c6366e12006d2e540d8491b6396fe568.tar.gz",
-      "hash": "sha256-thQ5ByiHf5zinfMJowaRq2KdJ9BIi/bqYUQ6l2/ZwkY="
+      "revision": "6249d08823f93dc35cb6fdfaeab58acce9de216a",
+      "url": "https://github.com/nix-community/home-manager/archive/6249d08823f93dc35cb6fdfaeab58acce9de216a.tar.gz",
+      "hash": "sha256-c9rrvbLgGgexQwot/5DPVymKy+qTZk0YuGo+g38OV9I="
     },
     "hytale-launcher-nix": {
       "type": "Git",
@@ -48,9 +48,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "cd4dc140229bc662998ef262516ea0321b60dee2",
-      "url": "https://github.com/JPyke3/hytale-launcher-nix/archive/cd4dc140229bc662998ef262516ea0321b60dee2.tar.gz",
-      "hash": "sha256-/sKAYDqcl2aZNMighA5NyrNIohHAqWZ/ihkHdG9zF2U="
+      "revision": "8d2376d0e29d8bf247b7c9f01ef6fee034b095c8",
+      "url": "https://github.com/JPyke3/hytale-launcher-nix/archive/8d2376d0e29d8bf247b7c9f01ef6fee034b095c8.tar.gz",
+      "hash": "sha256-nSf4V1TMETmsq51mHFYosUcd4kkznGbP8/kghSLsmmM="
     },
     "nix-flatpak": {
       "type": "Git",
@@ -69,8 +69,8 @@
       "type": "Channel",
       "name": "nixpkgs-unstable",
       "artifact": "nixexprs.tar.xz",
-      "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1143510.dab4bb3309c7/nixexprs.tar.xz",
-      "hash": "sha256-gEU9IYTaJC/dDdFkSE80e9ZV1WJhbU2X6Y4WdMpw040="
+      "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1144026.1e69be93f906/nixexprs.tar.xz",
+      "hash": "sha256-TqYGLvvevR9E1EF4SG3Juq2yTNZ3bhzbSDR5BchNoX4="
     },
     "nur-expressions": {
       "type": "Git",
@@ -81,9 +81,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "383b5a51f3f934c795f056118f1ef2164ad612fb",
-      "url": "https://gitlab.com/api/v4/projects/rycee%2Fnur-expressions/repository/archive.tar.gz?sha=383b5a51f3f934c795f056118f1ef2164ad612fb",
-      "hash": "sha256-sopLgSrHfF9igaezJQAnBHQEy50W+8bl37r1BJsJc70="
+      "revision": "00fc0170d5fc354dd1aa8f92ebb1d06f79f23f1a",
+      "url": "https://gitlab.com/api/v4/projects/rycee%2Fnur-expressions/repository/archive.tar.gz?sha=00fc0170d5fc354dd1aa8f92ebb1d06f79f23f1a",
+      "hash": "sha256-ipFW1ZzEMzKghzjHz0PSN/r8MpDdqI2tvl6stfl0RUc="
     },
     "sops-nix": {
       "type": "Git",
@@ -107,9 +107,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "4df3bf53f39593825c18f1d7402063cfefe57068",
-      "url": "https://github.com/cosmos72/twin/archive/4df3bf53f39593825c18f1d7402063cfefe57068.tar.gz",
-      "hash": "sha256-P7s++zfGzNDkKWCCjt3cqmV/W6K3bCHJFYvNQOqgdb4="
+      "revision": "93dbbfc9677cb527963fba133685837b4e89936c",
+      "url": "https://github.com/cosmos72/twin/archive/93dbbfc9677cb527963fba133685837b4e89936c.tar.gz",
+      "hash": "sha256-abpsITY0VpREXcLFxUTyOTvagqbpM4REKcI6tVGqaQA="
     }
   },
   "version": 8
