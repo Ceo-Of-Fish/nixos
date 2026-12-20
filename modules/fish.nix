@@ -8,10 +8,11 @@
       enable = true;
       interactiveShellInit = ''
         set fish_greeting # Disable greeting
-
-        function nu_pipe
-          # We use -c to execute the 'input' command specifically
-          eval $argv | nu -c "input"
+      
+        if status is-login
+          and test "$XDG_VTNR" = 1
+          and test -z "$DISPLAY"
+          exec startx
         end
       '';
       shellInit = ''

@@ -11,17 +11,9 @@
       </startupnotify>
     </action>
   </item>
-  <item label="Character Map">
+  <item label="Archive Manager">
     <action name="Execute">
-      <command>gnome-character-map</command>
-      <startupnotify>
-        <enabled>yes</enabled>
-      </startupnotify>
-    </action>
-  </item>
-  <item label="Ark File Archiver">
-    <action name="Execute">
-      <command>ark</command>
+      <command>file-roller</command>
       <startupnotify>
         <enabled>yes</enabled>
       </startupnotify>
@@ -30,43 +22,17 @@
 </menu>
 
 <menu id="apps-editors-menu" label="Editors">
-  <item label="GVim">
+  <item label="xed-editor">
     <action name="Execute">
-      <command>gvim</command>
-      <startupnotify>
-        <enabled>yes</enabled>
-        <wmclass>GVim</wmclass>
-      </startupnotify>
-    </action>
-  </item>
-  <item label="Emacs">
-    <action name="Execute">
-      <command>emacs</command>
-      <startupnotify>
-        <enabled>yes</enabled>
-        <wmclass>Emacs</wmclass>
-      </startupnotify>
-    </action>
-  </item>
-  <item label="GEdit">
-    <action name="Execute">
-      <command>gedit</command>
+      <command>xed</command>
       <startupnotify>
         <enabled>yes</enabled>
       </startupnotify>
     </action>
   </item>
-  <item label="Kate">
+  <item label="Vscodium">
     <action name="Execute">
-      <command>kate</command>
-      <startupnotify>
-        <enabled>yes</enabled>
-      </startupnotify>
-    </action>
-  </item>
-  <item label="Kwrite">
-    <action name="Execute">
-      <command>kwrite</command>
+      <command>codium</command>
       <startupnotify>
         <enabled>yes</enabled>
       </startupnotify>
@@ -75,30 +41,9 @@
 </menu>
 
 <menu id="apps-term-menu" label="Terminals">
-  <item label="Rxvt Unicode">
-    <action name="Execute">
-      <command>urxvt</command>
-    </action>
-  </item>
-  <item label="Gnome Terminal">
-    <action name="Execute">
-      <command>gnome-terminal</command>
-      <startupnotify>
-        <enabled>yes</enabled>
-      </startupnotify>
-    </action>
-  </item>
   <item label="ghostty">
     <action name="Execute">
       <command>ghostty</command>
-      <startupnotify>
-        <enabled>yes</enabled>
-      </startupnotify>
-    </action>
-  </item>
-  <item label="Konsole">
-    <action name="Execute">
-      <command>konsole</command>
       <startupnotify>
         <enabled>yes</enabled>
       </startupnotify>
@@ -115,7 +60,7 @@
       <command>firefox-nightly</command>
       <startupnotify>
         <enabled>yes</enabled>
-        <wmclass>Firefox</wmclass>
+        <wmclass>browser</wmclass>
       </startupnotify>
     </action>
   </item>
@@ -124,7 +69,16 @@
       <command>helium</command>
       <startupnotify>
         <enabled>yes</enabled>
-        <wmclass>Opera</wmclass>
+        <wmclass>browser</wmclass>
+      </startupnotify>
+    </action>
+  </item>
+  <item label="Mullvad Browser">
+    <action name="Execute">
+      <command>mullvad-browser</command>
+      <startupnotify>
+        <enabled>yes</enabled>
+        <wmclass>browser</wmclass>
       </startupnotify>
     </action>
   </item>
@@ -213,9 +167,9 @@
 </menu>
 
 <menu id="apps-fileman-menu" label="File Managers">
-  <item label="thunar">
+  <item label="nemo">
     <action name="Execute">
-      <command>thunar</command>
+      <command>nemo</command>
       <startupnotify>
         <enabled>yes</enabled>
       </startupnotify>
