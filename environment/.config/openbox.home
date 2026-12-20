@@ -13,4 +13,8 @@
       xrandr --output DP-1-3 --auto --left-of eDP-1
     '';
   };
+  xdg.configFile.openbox = {
+    source = /etc/nixos/environment/.config/openbox;
+    recursive = true;
+  };
 }

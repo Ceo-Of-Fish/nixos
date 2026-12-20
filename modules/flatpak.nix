@@ -10,10 +10,14 @@ in
 
   config = lib.mkIf config.modules.flatpak.enable {
     services.flatpak = {
-     enable = true;
-     packages = [
+      enable = true;
+      packages = [
         "org.vinegarhq.Sober"
       ];
+    };
+    xdg.portal = {
+      enable = true;
+      extraPortals = [ pkgs.xdg-desktop-portal-gtk ];
     };
   };
 }
