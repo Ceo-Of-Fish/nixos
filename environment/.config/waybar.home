@@ -1,0 +1,140 @@
+{ pkgs, ... }:
+
+{
+  programs.waybar = {
+    enable = true;
+
+    settings = {
+      TopBar = {
+        height = 4;
+#        width = 100;
+#        margin-top = 0;
+#        margin-right = 54;
+#        margin-left = 54;
+        spacing = 0;
+        modules-left = [ "tray" ];
+        modules-center = [ "clock" ];        
+        modules-right = [ "pulseaudio" "network" "custom/vpn" "battery" ];
+
+        tray = {
+          icon-size = 18;
+          spacing = 6;
+        };
+        clock = {
+          format = "{:%H:%M:%S}";
+          tooltip-format = "{:%A, %d %B %Y}";
+          interval = 1;
+        };
+        pulseaudio = {
+          format = "♪: {volume}%";
+          format-muted = "";
+          tooltip-format = "Volume: {volume}%";
+          on-click = "pavucontrol";
+        };
+
+        # Waybar config (Nix attribute-set syntax)
+        network = {
+          interval = 5;
+
+	  format-wifi = "ᯤ {signalStrength}%";
+          format-ethernet = "Eth";
+          format-disconnected = "ᯤ⃠";
+          format-disabled = "ᯤ⃠";
+
+          tooltip-format-wifi = "{ifname}: {essid}\nSignal: {signalStrength}%\nIP: {ipaddr}";
+          tooltip-format-ethernet = "{ifname}: {ipaddr}";
+          tooltip-format-disconnected = "Disconnected";
+        };
+
+        "custom/vpn" = {
+          exec = ''
+              if ${pkgs.networkmanager}/bin/nmcli -t -f TYPE connection show --active \
+                | ${pkgs.gnugrep}/bin/grep -Eiq 'vpn|wireguard'; then
+                echo "◉ VPN"
+              else
+                echo "○ VPN"
+              fi
+          '';
+          interval = 5;
+          tooltip = false;
+        };
+
+
+        battery = {
+          format = "{capacity}%";
+          format-charging = "⚡";
+          format-warning = "{capacity}%";
+          states = {
+            warning = 30;
+            critical = 15;
+          };
+        };
+      };
+    };
+
+    style = ''
+      * {
+        font-family: sans-serif;
+        font-size: 13px;
+        border: none;
+        min-height: 0;
+      }
+
+      window#waybar {
+        background: #2c001e;
+        color: #f7f3f2;
+        border-radius: 0px;
+      }
+
+      #custom-launcher {
+        color: #e95420;
+        font-size: 24px;
+        padding: 10px 0;
+      }
+
+      #workspaces button {
+        color: #f7f3f2;
+        background: transparent;
+        border-radius: 12px;
+        min-width: 34px;
+        min-height: 34px;
+        padding: 4px;
+        margin: 3px 0;
+      }
+
+      #workspaces button.active {
+        color: #ffffff;
+        background: #e95420;
+      }
+      #workspaces button:hover {
+        background: #77216f;
+      }
+
+      #clock {
+        color: #ffffff;
+        font-weight: bold;
+        padding: 10px 0;
+      }
+
+      #pulseaudio,
+      #network,
+      #battery,
+      #tray {
+        color: #f7f3f2;
+        padding: 4px 8;
+      }
+
+      #battery.warning {
+        color: #f9c440;
+      }
+
+      #battery.critical {
+        color: #ff6b6b;
+      }
+    '';
+  };
+
+  home.packages = with pkgs; [
+    pavucontrol
+  ];
+}

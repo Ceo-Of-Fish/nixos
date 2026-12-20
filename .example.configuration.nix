@@ -54,7 +54,9 @@ in
 /* ----------------------------------Enviroment---------------------------- */
 
   environment.cinnamon.enable = true;
+  environment.hyprland.enable = false;
   environment.twin.enable = true;
+  environment.dwm.enable = true;
 
 /* ----------------------------------Modules------------------------------- */
 
