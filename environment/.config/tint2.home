@@ -72,9 +72,9 @@ in
     freespace = 0
 
     # System tray
-    systray_padding = 4 0 6
+    systray_padding = 2 0 2
     systray_background_id = 1
-    systray_icon_size = 18
+    systray_icon_size = 14
     systray_icon_asb = 100 0 0
 
     # Clock
