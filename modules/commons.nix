@@ -6,7 +6,7 @@
 
   config = lib.mkIf config.modules.commons.enable {
 
-    nix.settings.experimental-features = [ "nix-command" ];
+    nix.settings.experimental-features = [ "nix-command" "flakes" ];
 
     #fonts
     fonts.packages = with pkgs; [
