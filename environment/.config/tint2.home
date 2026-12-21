@@ -61,7 +61,7 @@ in
     panel_size = 100% 40
     panel_margin = 0 0
     panel_padding = 4 0 4
-    panel_items = SFCFEEEB
+    panel_items = SFEEEB
     panel_background_id = 1
     panel_layer = top
     panel_dock = 0
@@ -76,14 +76,6 @@ in
     systray_background_id = 1
     systray_icon_size = 14
     systray_icon_asb = 100 0 0
-
-    # Clock
-    time1_format = %H:%M:%S
-    time1_font = sans bold 10
-    clock_font_color = #ffffff 100
-    clock_padding = 8 0
-    clock_background_id = 1
-    clock_tooltip = %A, %d %B %Y
 
     # Volume executor; left-click opens pavucontrol
     execp = new
@@ -133,6 +125,38 @@ in
     tooltip_font = sans 10
     tooltip_font_color = #f7f3f2 100
   '';
+
+  xdg.configFile."tint2/clockrc".text = ''
+    rounded = 0
+    border_width = 0
+    background_color = #2c001e 100
+    border_color = #2c001e 0
+
+    panel_monitor = primary
+    panel_position = top center horizontal
+    panel_size = 120 40
+    panel_margin = 0 0
+    panel_padding = 4 0 4
+    panel_items = C
+    panel_background_id = 1
+    panel_layer = top
+    panel_dock = 0
+    wm_menu = 0
+
+    time1_format = %H:%M:%S
+    time1_font = sans bold 10
+    clock_font_color = #ffffff 100
+    clock_padding = 8 0
+    clock_background_id = 1
+    clock_tooltip = %A, %d %B %Y
+
+    tooltip = 1
+    tooltip_padding = 4 4
+    tooltip_background_id = 1
+    tooltip_font = sans 10
+    tooltip_font_color = #ffffff 100
+  '';
+
 
   home.packages = with pkgs; [
     tint2
