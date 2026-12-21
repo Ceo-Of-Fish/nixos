@@ -15,6 +15,8 @@
       nemo-with-extensions # file manager
       file-roller # archive manager
       xed-editor # text editor
+      gnome-disk-utility # disk management
+      udisks
    /* tilt2 is managed in the .home files */
       gnome-calculator
       xinit

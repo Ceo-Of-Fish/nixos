@@ -53,10 +53,11 @@ in
 
 /* ----------------------------------Enviroment---------------------------- */
 
-  environment.cinnamon.enable = true;
+  environment.cinnamon.enable = false;
   environment.hyprland.enable = false;
-  environment.twin.enable = true;
-  environment.dwm.enable = true;
+  environment.twin.enable = false;
+  environment.dwm.enable = false;
+  environment.openbox.enable = true;
 
 /* ----------------------------------Modules------------------------------- */
 

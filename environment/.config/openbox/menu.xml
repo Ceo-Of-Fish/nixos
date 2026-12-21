@@ -11,6 +11,14 @@
       </startupnotify>
     </action>
   </item>
+  <item label="Disks">
+    <action name="Execute">
+      <command>gnome-disks</command>
+      <startupnotify>
+        <enabled>yes</enabled>
+      </startupnotify>
+    </action>
+  </item>
   <item label="Archive Manager">
     <action name="Execute">
       <command>file-roller</command>
