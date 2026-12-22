@@ -9,9 +9,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "0437b2b891850986fb1b94b645972e65937d30c1",
-      "url": "https://github.com/nix-community/flake-firefox-nightly/archive/0437b2b891850986fb1b94b645972e65937d30c1.tar.gz",
-      "hash": "sha256-T+6q8Y7duYZjkQVD0UL4TLTJhFH5LHAbiRe49yKRi18="
+      "revision": "54123b7dc4569bd94181e5ca5b24e3be6e985bd2",
+      "url": "https://github.com/nix-community/flake-firefox-nightly/archive/54123b7dc4569bd94181e5ca5b24e3be6e985bd2.tar.gz",
+      "hash": "sha256-k1JEB4P40eq9GNVGmff72ISwXRkwnIQby5ePnFFJPT8="
     },
     "helium-browser": {
       "type": "Git",
