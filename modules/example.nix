@@ -1,9 +1,9 @@
 { config, pkgs, lib, ... }:
 {
-  options.LOCATION.NAME.enable =
+  options.modules.NAME.enable =
     lib.mkEnableOption "THEDESC";
 
-  config = lib.mkIf config.LOCATION.NAME.enable {
+  config = lib.mkIf config.modules.NAME.enable {
   # options here
   };
 }
