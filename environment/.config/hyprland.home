@@ -1,6 +1,0 @@
-{ config, pkgs, ... }:
-{
-  xdg.configFile."hypr/hyprland.lua".text = ''
-   require("/etc/nixos/environment/.config/hyprland-configs/*.lua")
-  ''; 
-}
