@@ -1,0 +1,50 @@
+{
+  "$declared": {
+    "firefox-nightly": "github:nix-community/flake-firefox-nightly",
+    "home-manager": "https://channels.nixos.org/nixos-26.05/nixexprs.tar.zst",
+    "nix-community": "github:nix-community/NUR",
+    "nix-flatpak": "github:gmodena/nix-flatpak",
+    "nixpkgs": "https://channels.nixos.org/nixos-unstable/nixexprs.tar.xz"
+  },
+  "firefox-nightly": {
+    "type": "github",
+    "owner": "nix-community",
+    "repo": "flake-firefox-nightly",
+    "rev": "15936cf0684e184b9d3c18677cf06a0d8cea336d",
+    "narHash": "sha256-zh5rVaRHFNEb4zY6rSrb2/eP6e/7T+MVLjnj6y2QcNI=",
+    "lastModified": 1798037190,
+    "public": true
+  },
+  "home-manager": {
+    "type": "tarball",
+    "url": "https://releases.nixos.org/nixos/26.05/nixos-26.05.16219.d2459b10f99a/nixexprs.tar.zst?lastModified=1797892221&rev=d2459b10f99a84d4807eb2be29a0bb2ff2330323",
+    "rev": "d2459b10f99a84d4807eb2be29a0bb2ff2330323",
+    "narHash": "sha256-xUqZotkV4NBYjNU878x82/ptmEITZUkX3MWHIJBOuKo=",
+    "lastModified": 1797892221
+  },
+  "nix-community": {
+    "type": "github",
+    "owner": "nix-community",
+    "repo": "NUR",
+    "rev": "ee3a97b2d6f344d0d889e92ff67f81666ff64ce1",
+    "narHash": "sha256-YIC4wZnhJFhhbc8BhLw5NLibV7wbDq+EktM4pN6wK0Q=",
+    "lastModified": 1798044825,
+    "public": true
+  },
+  "nix-flatpak": {
+    "type": "github",
+    "owner": "gmodena",
+    "repo": "nix-flatpak",
+    "rev": "02656785ab214fa1c9655f1beaaf0269eeeec2ca",
+    "narHash": "sha256-f7Z4PmfnRxf7+37NN48ep+KsQauGtL5REE99pJtMNp8=",
+    "lastModified": 1791644268,
+    "public": true
+  },
+  "nixpkgs": {
+    "type": "tarball",
+    "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1143916.23bf3288d87f/nixexprs.tar.xz?lastModified=1797460341&rev=23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "narHash": "sha256-vaHcLEvJYSWZxA8JACbMyoInlrige/XJbC8mJBsitds=",
+    "lastModified": 1797460341
+  }
+}
