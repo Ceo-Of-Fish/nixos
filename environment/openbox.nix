@@ -16,6 +16,7 @@
       file-roller # archive manager
       xed-editor # text editor
       gnome-disk-utility # disk management
+      gnome-terminal
       udisks
    /* tilt2 is managed in the .home files */
       gnome-calculator
