@@ -1,10 +1,10 @@
 { config, lib, pkgs, ... }:
 
 let
-  selected = config.bootloader;
+  selected = config.modules.bootloader;
 in
 {
-  options.bootloader = lib.mkOption {
+  options.modules.bootloader = lib.mkOption {
     type = lib.types.enum [ "bios" "uefi" "secureBoot" ];
     default = "uefi";
     description = "Bootloader configuration to use.";
